@@ -2,7 +2,7 @@
 
 ### テキスト
 
-* 「Amazon Web Services実践入門」 ([Amazon](http://www.amazon.co.jp/dp/4774176737/))
+* 「Amazon Web Services実践入門」 ([Amazon](http://www.amazon.co.jp/dp/4774176737/), [技術評論社](http://gihyo.jp/book/2015/978-4-7741-7673-4))
 
 ### 参考資料
 

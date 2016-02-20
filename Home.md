@@ -6,7 +6,8 @@
 
 ### 参考資料
 
-* サポートページ: http://gihyo.jp/book/2015/978-4-7741-7673-4/support
+* [サポートページ：Amazon Web Services実践入門](http://gihyo.jp/book/2015/978-4-7741-7673-4/support)
+* [AWSアカウントを取得したら速攻でやっておくべき初期設定まとめ](http://qiita.com/tmknom/items/303db2d1d928db720888)
 
 ### 勉強会メモ
 
